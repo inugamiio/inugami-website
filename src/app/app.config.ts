@@ -14,7 +14,7 @@ InugamiIconsUtils.register(INUGAMI_DEFAULT_ICONS);
 const APPLICATION = signal<string>('inugami');
 const ENV         = signal<string>('PRD');
 const SESSION_UID = signal<string>(UuidUtils.buildUid());
-const VERSION     = signal<string>('4.2.6');
+const VERSION     = signal<string>('5.0.0');
 
 export const appConfig: ApplicationConfig = {
   providers: [

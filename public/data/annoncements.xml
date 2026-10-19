@@ -2,6 +2,25 @@
 
     <annoncements>
       <!-- ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: -->
+      <annoncement application="inugami" version="5.0.0" date="2026-10-19">
+        <features>
+          <item title="[#446] FEAT : Upgrade to JDK 25 SpringBoot 4"
+                link="https://github.com/inugamiio/inugami/pull/447/changes">
+            <example>
+              <description>
+                <![CDATA[
+                <p>
+                  <em>Inugami Major Version</em>. The transition to version <em>5</em> introduces an update to <em>JDK 25</em>, <em>SpringBoot 4</em> and <em>Jakarta Servlet API 6.1.0</em>.
+                </p>
+
+                 ]]>
+              </description>
+            </example>
+          </item>
+        </features>
+      </annoncement>
+
+      <!-- ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: -->
       <annoncement application="inugami" version="4.2.6" date="2026-04-06">
         <features>
           <item title="[#444] FEAT : Migrating to virtual threads"
